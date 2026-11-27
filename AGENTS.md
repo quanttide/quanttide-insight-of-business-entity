@@ -2,7 +2,7 @@
 
 ## 定位
 
-本仓库存放业务域洞察（`qtcloud/`、`qtclass/`、`qtdata/`、`qtadmin/`、`qtrecurit/`）与公司级定位文档（`intro/`）。[index.md](index.md) 是意图与实现差距分析的全景锚点。
+本仓库存放业务域洞察（`qtcloud/`、`qtclass/`、`qtdata/`、`qtadmin/`）与公司级定位文档（`intro/`）。[index.md](index.md) 是意图与实现差距分析的全景锚点。
 
 ## insight 的定义
 

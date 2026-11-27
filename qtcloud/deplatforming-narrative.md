@@ -23,7 +23,7 @@
 - 企业微信接口问题导致数据导不出（8-30 已讨论），直接推动了邮件工作流规范
 - 秘书在飞书群做调研遇到「非好友不能私信」的平台限制——同一个痛点在日常里反复现身
 
-自己的痛点和中小企业的痛点同构，这正是 [classroom-as-innovation-lab](../qtclass/classroom-as-innovation-lab.md) 说的「自己就是市场的一个样本」。痛点如何变成交付能力，见 [dogfooding-as-strategy](dogfooding-as-strategy.md)。
+自己的痛点和中小企业的痛点同构，这正是 [classroom-as-innovation-lab](../qtclass/classroom-as-innovation-lab.md) 说的「自己就是市场的一个样本」。
 
 ## 业务边界
 

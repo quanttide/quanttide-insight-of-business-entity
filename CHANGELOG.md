@@ -1,3 +1,4 @@
+- 清理过时：删 qtconsult/ 整目录（自我客户）与 qtcloud/dogfooding-as-strategy（自我改造即策略，验证主场已换市场）；deplatforming 拆死链；qtclass/studio 旧词「创作空间」对齐现名；index 全景修 qtclass/qtdata 现状、删 qtrecurit 行（已迁联盟）；AGENTS 保留列表同步
 - 新增 qtadmin/platform-shape-from-gallery.md：从 gallery 信息组织反推 qtadmin 平台形态——六个职能域即产品模块、心脏是治理流程引擎、权限来自三权分立、人与 AI 同一操作面、对内管理面；含分层归属待定问题
 - 加深四篇原文（2026-11-02）挂入门槛坐标：business-lines-and-clouds 新增「五、门槛坐标」（预制菜给谁吃）、open-source-as-moat 新增「失败生产线」（不可伪造上下文量产）、intent-supply 新增「与门槛坐标的关系」（执行前提）、free-traffic-leverage 新增「进来只是开始」（入口 vs 水平收敛）；均互链新篇
 - 新增 intro/threshold-as-the-feature.md：门槛是体系最大的 feature——五条线一个对象（云=预制菜/课堂=教会/VIP=收敛/学员=跨门槛/咨询=推广）+ 降低门槛的失败工作流与单任务实证；点名上门实施判死缓；源群聊实录，索引挂重审队列 2027-05

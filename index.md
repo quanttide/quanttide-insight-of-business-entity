@@ -16,10 +16,9 @@
 | 应用 | 意图核心 | 实现现状 | 过时判断 |
 |------|---------|---------|---------|
 | qtcloud | 五大云：资产、执行、写作、客服、创新 | CLI 空壳，Studio 事件契约三屏静态数据 | 错位 |
-| qtclass | 学生为中心的自学平台 | 课表、课堂、点名 | 错位 |
-| qtdata | 平台化、三方体系、客户资产第一优先级 | CLI 本地单用户，Studio mock 看板 | 落后 |
+| qtclass | 学生为中心的自学平台 | lite：课程/班级/学习/众包与任务系统已上线公测；studio：工作台四屏 | 基本对齐 |
+| qtdata | 平台化、三方体系、客户资产第一优先级 | lite：数据配方（Recipes）已上线公测；客户资产等意图仍无代码承接 | 落后 |
 | qtadmin | 治理思想平台化 | CLI 十二领域命令，Studio 页面为空 | 错位 |
-| qtrecurit | 序列轨道与考核标准 | 邮件漏斗统计 | 落后 |
 
 ## 结构性缺口
 
@@ -58,4 +57,4 @@
 | `business/` | quanttide-insight-of-business-development |
 | `delib/` | quanttide-insight-of-deliberation-management |
 
-本仓库保留：业务域洞察（`qtcloud/`、`qtclass/`、`qtdata/`、`qtadmin/`、`qtrecurit/`）与本文件（意图差距全景分析）。
+本仓库保留：业务域洞察（`qtcloud/`、`qtclass/`、`qtdata/`、`qtadmin/`）与本文件（意图差距全景分析）。
