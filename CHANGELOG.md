@@ -1,3 +1,4 @@
+- 清空 qtclass 组：26 篇正文全部清空，index.md 只留标题（用户裁决；正文在 git 历史）
 - 清除并轨口径：business-lines-and-clouds「招聘导流」、zero-trust-axiom「课堂并轨」改分级；recruitment-crisis-as-funnel-strategy 挂「前提已推翻（2026-11-28）」状态并给引用句加废弃标注——并轨口径已废，改为课堂按课程标准、招聘按招聘标准
 - 清理过时：删 qtconsult/ 整目录（自我客户）与 qtcloud/dogfooding-as-strategy（自我改造即策略，验证主场已换市场）；deplatforming 拆死链；qtclass/studio 旧词「创作空间」对齐现名；index 全景修 qtclass/qtdata 现状、删 qtrecurit 行（已迁联盟）；AGENTS 保留列表同步
 - 新增 qtadmin/platform-shape-from-gallery.md：从 gallery 信息组织反推 qtadmin 平台形态——六个职能域即产品模块、心脏是治理流程引擎、权限来自三权分立、人与 AI 同一操作面、对内管理面；含分层归属待定问题
