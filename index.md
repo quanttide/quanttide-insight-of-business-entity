@@ -28,7 +28,7 @@
 
 - qtcloud 与 qtclass 风险最高，现有代码方向会持续误导后续开发，先对齐产品概念再补功能
 - qtdata 已有 STATUS 差距分析，按 roadmap 推进即可
-- 各应用细节见各域文件夹的 [intention-gap](./qtdata/intention-gap.md) 文档
+- 各应用细节见各域文件夹的 index（如 [qtdata](./qtdata/index.md)）
 
 ## 到期重审队列
 
@@ -36,8 +36,9 @@
 
 | 证伪时限 | 洞察 |
 |----------|------|
-| 2026-12 | [demand-outpacing-capacity](qtcloud/demand-outpacing-capacity.md)、[institution-generation-path](qtclass/institution-generation-path.md)（第一形态）、[subcontract-replay](qtcloud/subcontract-replay.md)、[sales-side-scarcity](qtdata/sales-side-scarcity.md) |
+| 2026-12 | [demand-outpacing-capacity](qtcloud/demand-outpacing-capacity.md)、[institution-generation-path](qtclass/institution-generation-path.md)（第一形态）、[subcontract-replay](qtcloud/subcontract-replay.md) |
 | 2027-03 | [founder-judgment-as-intent](intro/founder-judgment-as-intent.md)、[security-as-metric](intro/security-as-metric.md)、[value-judgment-authority](qtclass/value-judgment-authority.md)、[willingness-as-currency](qtclass/willingness-as-currency.md)、[testing-culture](qtclass/testing-culture.md)、[ai-maintainable-radius](qtcloud/ai-maintainable-radius.md)、[governance-system-identity](intro/governance-system-identity.md)、[institution-generation-path](qtclass/institution-generation-path.md)（第二形态·标准倒挂） |
+| 2027-06 | [qtdata](./qtdata/index.md)（数据标准化迟到的原因，五条） |
 | 2027-05 | [threshold-as-the-feature](intro/threshold-as-the-feature.md)（入门任务成本） |
 | 2027-09 | [intent-supply](intro/intent-supply.md) |
 

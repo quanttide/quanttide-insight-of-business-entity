@@ -1,3 +1,4 @@
+- 清空 qtdata 组并改为 index.md：删 README、self-disruption、sales-side-scarcity、intention-gap 四篇（用户裁决，正文在 git 历史），新篇「数据标准化迟到的原因」五条预测——出口早成熟让落纸成多余动作、验收可机器判决定停在哪一层、判定权归跑过一遍的一方、先跑通单元再谈契约、词的占用使供给侧问题不出现；index 全景与重审队列同步，intro 里指向已删篇的死链改为自洽表述
 - 清空 qtclass 组：26 篇正文全部清空，index.md 只留标题（用户裁决；正文在 git 历史）
 - 清除并轨口径：business-lines-and-clouds「招聘导流」、zero-trust-axiom「课堂并轨」改分级；recruitment-crisis-as-funnel-strategy 挂「前提已推翻（2026-11-28）」状态并给引用句加废弃标注——并轨口径已废，改为课堂按课程标准、招聘按招聘标准
 - 清理过时：删 qtconsult/ 整目录（自我客户）与 qtcloud/dogfooding-as-strategy（自我改造即策略，验证主场已换市场）；deplatforming 拆死链；qtclass/studio 旧词「创作空间」对齐现名；index 全景修 qtclass/qtdata 现状、删 qtrecurit 行（已迁联盟）；AGENTS 保留列表同步
