@@ -1,3 +1,4 @@
+- 重写 qtdata/index.md 为叙事体：按认识的推进讲故事（三件事落地 → 三个错误解释逐个被代码排除 → 三个成熟条件同时成立使落纸成多余 → 词的占用伏笔 → 课堂咨询因换人逼上纸面 → 验收能否机器判决定停在那一层），预测与证伪条件随叙述在末尾给出
 - 清空 qtdata 组并改为 index.md：删 README、self-disruption、sales-side-scarcity、intention-gap 四篇（用户裁决，正文在 git 历史），新篇「数据标准化迟到的原因」五条预测——出口早成熟让落纸成多余动作、验收可机器判决定停在哪一层、判定权归跑过一遍的一方、先跑通单元再谈契约、词的占用使供给侧问题不出现；index 全景与重审队列同步，intro 里指向已删篇的死链改为自洽表述
 - 清空 qtclass 组：26 篇正文全部清空，index.md 只留标题（用户裁决；正文在 git 历史）
 - 清除并轨口径：business-lines-and-clouds「招聘导流」、zero-trust-axiom「课堂并轨」改分级；recruitment-crisis-as-funnel-strategy 挂「前提已推翻（2026-11-28）」状态并给引用句加废弃标注——并轨口径已废，改为课堂按课程标准、招聘按招聘标准
