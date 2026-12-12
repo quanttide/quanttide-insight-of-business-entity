@@ -31,7 +31,6 @@ meta 的成长路径：
 
 ## 与其他洞察的关系
 
-- [qtcloud-work](qtcloud-work.md)：孵化与毕业的节奏同源——毕业条件先于拆分、接缝预付、领域语言随域走
 - [qtcloud](qtcloud.md)（母体定位）：主站剩门户、孵化器与地基三样；协议的家在 meta，不在主站
 - [ai-output-discipline](ai-output-discipline.md)：契约成为运行时验收标准，是「AI 产出必须可被理解」这一约束的执行面
 

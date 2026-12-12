@@ -2,7 +2,7 @@
 
 > 命题：业务线（qtdata、qtclass）在河里行船，云吃掉可产品化的航段——自我竞争是基本结构，不是边界事故；qtadmin 是终点，当它能稳定做出新的领域，经验就收敛了。
 
-来源：与 AI 的架构对话（2026-09-08，四仓库分工辨析）+ qtadmin 领域去向表先例（human / connect / asset / business 已拆分）+ [qtcloud-work](../qtcloud/qtcloud-work.md)（孵化毕业节奏）
+来源：与 AI 的架构对话（2026-09-08，四仓库分工辨析）+ qtadmin 领域去向表先例（human / connect / asset / business 已拆分）
 
 ## 一、两条坐标轴，不是一张平面清单
 
@@ -51,4 +51,3 @@
 
 - [institution-innovation-lab](institution-innovation-lab.md)：孵化循环是实验室定位在仓库结构上的形态——治理在生产中演化
 - [zero-trust-axiom](zero-trust-axiom.md)：交付即筛选——业务线的经营行为本身就是信任生产，云的执行端点把信任生产标准化
-- [qtcloud-work](../qtcloud/qtcloud-work.md)：工作云的孵化与毕业节奏，本文体系轴的具体化
